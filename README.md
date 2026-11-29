@@ -5,14 +5,12 @@
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
-An interactive 3D solar system simulation built with Three.js that allows users to explore the planets and control their orbital speeds. Experience the beauty of our solar system with realistic planet sizes, orbits, and interactive controls.
-
-![Solar System Preview](preview.gif)
+An interactive 3D solar system simulation built with Three.js that allows users to explore the planets and control their orbital speeds. Experience the beauty of our solar system with stylised planet sizes and orbits, and interactive controls.
 
 ## ✨ Features
 
 - 🌞 Realistic 3D visualization of the solar system
-- 🪐 All 8 planets with accurate relative sizes and distances
+- 🪐 All 8 planets, each with its own size, distance and orbital speed
 - 🎮 Interactive speed controls for each planet
 - ⭐ Beautiful starry background
 - 🌓 Dark/Light theme toggle
@@ -25,7 +23,6 @@ An interactive 3D solar system simulation built with Three.js that allows users 
 
 [View Live Demo](https://yadavshruti6.github.io/Solar-system-simulation/)
 
-> Note: The live demo will be available after GitHub Pages deployment is complete.
 
 ## 🛠️ Technologies Used
 
