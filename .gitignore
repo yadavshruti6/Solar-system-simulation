@@ -47,3 +47,5 @@ $RECYCLE.BIN/
 # Backup files
 *.backup
 *~ 
+# Environment variables — never commit real secrets
+.env
